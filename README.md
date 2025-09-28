@@ -1,5 +1,7 @@
 # Pointcloud Viewer
 
+The micro-python scripts for the LDS02RR lidar is inspired from the [kaiaai's repository](https://github.com/kaiaai/LDS/tree/main).
+
 ## Compilation of the script
 
 To compile the script into an only one executable file, you will need to install the PyInstaller library.
